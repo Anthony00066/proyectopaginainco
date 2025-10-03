@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página INCO</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* NAV */
+    nav {
+      background-color: #7F1D1D;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      margin-right: 40px;
+    }
+
+    .logo img {
+      width: 100px;
+      height: auto;
+      margin-right: 10px;
+    }
+
+    /* Menú */
+    .menu {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu li {
+      position: relative;
+      margin-left: 10px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      padding: 8px 12px;
+      display: block;
+    }
+
+    .menu a:hover {
+      background-color: #250d07;
+      border-radius: 5px;
+    }
+
+    /* Submenús */
+    .submenu {
+      display: none;
+      position: absolute;
+      background-color: #b12c14;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      top: 100%;
+      left: 0;
+      min-width: 180px;
+      border-radius: 5px;
+    }
+
+    .submenu li {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .submenu li:last-child {
+      border-bottom: none;
+    }
+
+    .menu li:hover .submenu {
+      display: block;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background-image: url("leon.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      font-size: 60px;
+      font-weight: bold;
+      flex-direction: column;
+    }
+
+    .hero h1 {
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    /* Contenido */
+    .contenido {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .contenido h2 {
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    .contenido img {
+      margin-top: 20px;
+      width: 15%;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <!-- Logo -->
+    <div class="logo">
+      <img src="unnamed.png" alt="Logo INCO">
+      INCO
+    </div>
+
+    <!-- Menú -->
+    <ul class="menu">
+      <li><a href="index.html">Página principal</a></li>
+      <li><a href="matricula.html">Proceso de matrícula</a></li>
+      <li>
+        <a href="#">Oferta académica ▾</a>
+        <ul class="submenu">
+          <li><a href="conta.html">Técnico Administrativo Contable</a></li>
+          <li><a href="dsw.html">Técnico DSW</a></li>
+          <li><a href="st.html">Técnico Servicios Turísticos</a></li>
+          <li><a href="flex.html">Modalidades flexibles</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Actividades extracurriculares ▾</a>
+        <ul class="submenu">
+          <li><a href="deporte.html">Deportes</a></li>
+          <li><a href="arte-y-cultura.html">Arte y cultura</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>TECNICO VOCACIONAL<br>EN ADMINISTRATIVO CONTABLE.</h1>
+  </section>
+<div class="contenido">
+    <h1>OBJETIVO GENERAL</h1>
+<h2>
+Desarrollar en los estudiantes competencias integrales que les permitan diseñar, organizar, analizar y controlar la información financiera y
+ económica relacionada con las distintas operaciones empresariales. Este propósito se fundamenta en la aplicación responsable y eficiente de técnicas y
+  herramientas contables, administrativas y tecnológicas, así como en el manejo adecuado de conocimientos especializados en el ámbito económico.
+
+Asimismo, busca fortalecer la capacidad de interpretar de manera crítica y correcta las normas, procedimientos, políticas y 
+disposiciones legales de carácter mercantil, civil y tributario que regulan la actividad empresarial, de manera que los futuros profesionales puedan garantizar transparencia,
+ confiabilidad y pertinencia en la gestión de la información.</h2>
+
+ <H1>OBJETIVO ESPECIFICO</H1>
+
+ <H2>Formar en el alumnado competencias técnicas, humano-sociales, académicas y emprendedoras que le permitan incorporarse de manera 
+  integral y efectiva al mundo productivo, ya sea en calidad de empleado altamente competente o como empleador con visión estratégica, capaz de g
+  enerar proyectos innovadores, fomentar el desarrollo sostenible, impulsar la competitividad empresarial y contribuir de forma activa al progreso económico y 
+  social de su comunidad.</H2>
+
+
+  <style>
+  .cuadro {
+    width: 300px; /* Ancho del cuadro */
+    padding: 15px; /* Espacio interno */
+    border: 1px solid #fffafa; /* Borde gris */
+    background-color: #f9f9f9; /* Color de fondo */
+    text-align: center; /* Centrar texto */
+    font-family: Arial, sans-serif; /* Fuente */
+    margin: 20px auto; /* Centrar horizontalmente en la página */
+    border-radius: 4px; /* Bordes redondeados */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra ligera */
+  }
+</style>
+
+<div class="cuadro">
+  Puestos de Trabajo.
+<div class="cuadro">
+  <ul class="job-list">
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title"> Gerente de su propia empresa
+
+</div>
+        <br>
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title"> Asistente de recursos humanos.</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title">Planillero</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title">Cajeros.</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title"> Impulsadores de productos (displays)</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title"> Asistente de compras.</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title"> Recepcionista.</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title"> Servicio al cliente.
+
+</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title">Ejecutivo de venta.</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title">Archivista</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title"> Asistente administrativo.</div>        <br>
+
+      </div>
+    </li>
+    <li class="job-item">
+      <div class="avatar"></div>
+      <div class="job-content">
+        <div class="job-title">Asistente contable.</div>        <br>
+
+      </div>
+    </li>
+  </ul>
+</div>
+</div>
+<br> <hr>
+<h1>Modulos de Bachillerato Técnico Vocacional Administrativo Contable</h1>
+<img src="contahorario.PNG" alt="Ejemplo" style="width:1000px; height:auto; border-radius:8px;">
+
+
+</body>
+</html>

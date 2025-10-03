@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página INCO</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* NAV */
+    nav {
+      background-color: #7F1D1D;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      margin-right: 40px;
+    }
+
+    .logo img {
+      width: 100px;
+      height: auto;
+      margin-right: 10px;
+    }
+
+    /* Menú */
+    .menu {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu > li {
+      position: relative;
+      margin-left: 10px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      padding: 8px 12px;
+      display: block;
+    }
+
+    .menu a:hover {
+      background-color: #250d07;
+      border-radius: 5px;
+    }
+
+    /* Submenús */
+    .submenu {
+      display: none;
+      position: absolute;
+      background-color: #b12c14;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      top: 100%;
+      left: 0;
+      min-width: 180px;
+      border-radius: 5px;
+      z-index: 20;
+    }
+
+    .submenu li {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .submenu li:last-child {
+      border-bottom: none;
+    }
+
+    .menu li:hover .submenu {
+      display: block;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background-image: url("leon.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      font-size: 60px;
+      font-weight: bold;
+      flex-direction: column;
+    }
+
+    .hero h1 {
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    /* Contenido */
+    .contenido {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .contenido h2 {
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    .contenido img {
+      margin-top: 20px;
+      width: 15%;
+    }
+
+    /* Imágenes */
+    .imagenes {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+    }
+
+    .imagenes img {
+      width: 22%;
+      height: auto;
+      border-radius: 10px;
+    }
+
+    /* Misión y Visión */
+    .contenedor {
+      display: flex;
+      justify-content: center;
+      gap: 50px;
+      margin: 40px 20px;
+    }
+
+    .parrafo {
+      width: 80%;
+      text-align: justify;
+    }
+
+    .parrafo h2 {
+      text-align: center;
+      font-weight: 400;
+      margin-bottom: 15px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <!-- Logo -->
+    <div class="logo">
+      <img src="unnamed.png" alt="Logo INCO">
+      INCO
+    </div>
+
+    <!-- Menú -->
+    <ul class="menu">
+      <li><a href="index.html">Página principal</a></li>
+      <li><a href="matricula.html">Proceso de matrícula</a></li>
+      <li>
+        <a href="#">Oferta académica ▾</a>
+        <ul class="submenu">
+          <li><a href="conta.html">Técnico Administrativo</a></li>
+          <li><a href="dsw.html">Técnico DSW</a></li>
+          <li><a href="st.html">Técnico Servicios</a></li>
+          <li><a href="flex.html">Modalidades flexibles</a></li>
+        </ul>
+      </li>
+      <li>
+        <a href="#">Actividades extracurriculares ▾</a>
+        <ul class="submenu">
+          <li><a href="deporte.html">Deportes</a></li>
+          <li><a href="arte y cultura.html">Arte y cultura</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>MODALIDADES FLEXIBLES</h1>
+  </section>
+
+  <!-- Contenido -->
+  <div class="contenido">
+    <h1>OBJETIVO GENERAL</h1>
+    <h2>
+      Brindar un servicio educativo gratuito y accesible a jóvenes y adultos en situación de sobreedad y vulnerabilidad,
+       con el fin de garantizar que logren completar los once años de escolaridad, promoviendo su inclusión social y 
+       el desarrollo integral. A través de modalidades de aprendizaje flexibles y adaptadas a sus necesidades, se busca 
+       ofrecer una formación académica de calidad, apoyada por estrategias de acompañamiento personalizadas, recursos didácticos gratuitos 
+       y el fortalecimiento de habilidades socioemocionales, contribuyendo así a mejorar sus oportunidades de inserción laboral y su calidad de vida.</h2>
+
+    <H1>OBJETIVO ESPECIFICO</H1>
+    <H2>Diseñar y ofrecer un plan de estudios flexible que se ajuste a las características y ritmos de aprendizaje de los jóvenes y adultos en situación 
+      de sobreedad, asegurando que puedan completar los once años de escolaridad de manera eficiente.</H2>
+    
+    <h2>Apoyo académico y emocional constante a través de tutorías personalizadas, asesorías y actividades extracurriculares, que fortalezcan
+     tanto el conocimiento académico como el desarrollo socioemocional de los participantes.
+    </H2>
+
+    <img src="Cap13.PNG" alt="Ejemplo" style="width: 500px; height:auto; border-radius:8px;">
+

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página INCO</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* NAV */
+    nav {
+      background-color: #7F1D1D;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      margin-right: 40px;
+    }
+
+    .logo img {
+      width: 100px;
+      height: auto;
+      margin-right: 10px;
+    }
+
+    /* Menú */
+    .menu {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu > li {
+      position: relative;
+      margin-left: 10px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      padding: 8px 12px;
+      display: block;
+    }
+
+    .menu a:hover {
+      background-color: #250d07;
+      border-radius: 5px;
+    }
+
+    /* Submenús */
+    .submenu {
+      display: none;
+      position: absolute;
+      background-color: #b12c14;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      top: 100%;
+      left: 0;
+      min-width: 180px;
+      border-radius: 5px;
+      z-index: 20;
+    }
+
+    .submenu li {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .submenu li:last-child {
+      border-bottom: none;
+    }
+
+    .menu li:hover .submenu {
+      display: block;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background-image: url("leon.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      font-size: 60px;
+      font-weight: bold;
+      flex-direction: column;
+    }
+    .hero h1 {
+      margin: 0;
+      line-height: 1.2;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <!-- Logo -->
+    <div class="logo">
+      <img src="unnamed.png" alt="Logo INCO">
+      INCO
+    </div>
+
+    <!-- Menú -->
+    <ul class="menu">
+      <li><a href="index.html">Página principal</a></li>
+      <li><a href="">Proceso de matrícula</a></li>
+
+      <li>
+        <a href="#">Oferta académica ▾</a>
+        <ul class="submenu">
+          <li><a href="conta.html">Técnico Administrativo</a></li>
+          <li><a href="dsw.html">Técnico DSW</a></li>
+          <li><a href="st.html">Técnico Servicios</a></li>
+          <li><a href="flex.html">Modalidades flexibles</a></li>
+        </ul>
+      </li>
+
+      <li>
+        <a href="#">Actividades extracurriculares ▾</a>
+        <ul class="submenu">
+          <li><a href="deporte.html">Deportes</a></li>
+          <li><a href="arte y cultura.html">Arte y cultura</a></li>
+        </ul>
+      </li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>MATRICULA</h1>
+  </section>
+  <br>
+  <br> 
+  <br>
+  <style>
+  .cuadro {
+    width: 300px; /* Ancho del cuadro */
+    padding: 15px; /* Espacio interno */
+    border: 1px solid #ccc; /* Borde gris */
+    background-color: #f9f9f9; /* Color de fondo */
+    text-align: center; /* Centrar texto */
+    font-family: Arial, sans-serif; /* Fuente */
+    margin: 20px auto; /* Centrar horizontalmente en la página */
+    border-radius: 4px; /* Bordes redondeados */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra ligera */
+  }
+</style>
+
+<div class="cuadro">
+  NUEVO INGRESO
+</div>
+
+<div class="contenedor">
+  <div class="fila">
+    <img src="primer año.PNG" alt="Imagen 1">
+    <img src="segundo año.PNG" alt="Imagen 2">
+  </div>
+  <div class="fila">
+    <img src="tercer año.PNG" alt="Imagen 3">
+  </div>
+</div>
+
+<style>
+  .contenedor {
+    width: 800px; /* ajusta el ancho */
+    margin: auto;
+    text-align: center;
+  }
+
+  .fila {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .fila img {
+    width: 90%;   /* tamaño de las imágenes */
+    height: auto;
+    object-fit: cover;
+    margin: 50px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  }
+</style>
+<style>
+  .cuadro {
+    width: 300px; /* Ancho del cuadro */
+    padding: 15px; /* Espacio interno */
+    border: 1px solid #fffafa; /* Borde gris */
+    background-color: #f9f9f9; /* Color de fondo */
+    text-align: center; /* Centrar texto */
+    font-family: Arial, sans-serif; /* Fuente */
+    margin: 20px auto; /* Centrar horizontalmente en la página */
+    border-radius: 4px; /* Bordes redondeados */
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1); /* Sombra ligera */
+  }
+</style>
+
+<div class="cuadro">
+  ANTIGUO INGRESO
+
+
+</div>
+<div class="contenedor">
+  <div class="fila">
+    
+    <img src="segundo año viejo.PNG" alt="Imagen 1">
+    <img src="tercer año viejo.PNG" alt="Imagen 2">
+  </div>
+  <div class="fila">
+  </div>
+
+
+<style>
+  .contenedor {
+    width: 800px; /* ajusta el ancho */
+    margin: auto;
+    text-align: center;
+  }
+
+  .fila {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 20px;
+  }
+
+  .fila img {
+    width: 90%;   /* tamaño de las imágenes */
+    height: auto;
+    object-fit: cover;
+    margin: 50px;
+    border-radius: 8px;
+    box-shadow: 0 3px 6px rgba(0,0,0,0.2);
+  }
+</style>
+<hr>
+</div>
+
+
+<style>
+  .contenedor {
+    text-align: center; /* Centra el contenido */
+  }
+  .fila {
+    display: flex;
+    justify-content: center;
+    gap: 10px; /* Espacio entre imágenes */
+    margin-top: 1px;
+  }
+  img {
+    width: 150px; /* Ajusta el tamaño de las imágenes */
+    border-radius: 6px; /* Bordes redondeados opcionales */
+  }
+</style>
+
+<div class="contenedor">
+  <!-- Imagen de arriba -->
+<img src="numero1.PNG" alt="Ejemplo" style="width:800px; height:auto; border-radius:8px;">
+<p>
+  <!-- Fila con dos imágenes -->
+  <div class="fila">
+    <img src="numero2.PNG" alt="Imagen inferior izquierda">
+    <img src="numero3.PNG" alt="Imagen inferior derecha">
+  </div>
+</div>
+ <center>
+<h1>Para Recepción de Documentos</h1>
+<img src="Captura01.PNG" style="width:800px; height:auto; border-radius:8px;">
+</center>
+<hr>
+
+<center>
+  <h1>Pasos a Seguir</h1>
+<img src="paso1.PNG" alt="Ejemplo" style="width:900px; height:auto; border-radius:8px;">
+</center>
+
+
+
+
+
+
+<div class="cuadro">
+  <a href="https://forms.gle/CvvLZNkawVd43xnS9" target="_blank">
+    Formulario de Inscripción
+  </a>
+</div>
+<center>
+<img src="paso2.PNG" style="width:900px; height:auto; border-radius:8px;">
+</center>
+<center>
+<img src="paso3.PNG" style="width:900px; height:auto; border-radius:8px;">
+</center>
+<center>
+<img src="inicio01.PNG" style="width:900px; height:auto; border-radius:8px;">
+</center>
+</html>
+</body>

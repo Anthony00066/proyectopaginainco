@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página INCO</title>
+
+  <!-- Fuente -->
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100;300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Montserrat', sans-serif;
+    }
+
+    /* NAV */
+    nav {
+      background-color: #7F1D1D;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 10px 30px;
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 10;
+    }
+
+    /* Logo */
+    .logo {
+      display: flex;
+      align-items: center;
+      color: white;
+      font-size: 20px;
+      font-weight: bold;
+      margin-right: 40px;
+    }
+
+    .logo img {
+      width: 100px;
+      height: auto;
+      margin-right: 10px;
+    }
+
+    /* Menú */
+    .menu {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+
+    .menu li {
+      position: relative;
+      margin-left: 10px;
+    }
+
+    .menu a {
+      text-decoration: none;
+      color: white;
+      font-size: 16px;
+      padding: 8px 12px;
+      display: block;
+    }
+
+    .menu a:hover {
+      background-color: #250d07;
+      border-radius: 5px;
+    }
+
+    /* Submenús */
+    .submenu {
+      display: none;
+      position: absolute;
+      background-color: #b12c14;
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      top: 100%;
+      left: 0;
+      min-width: 180px;
+      border-radius: 5px;
+    }
+
+    .submenu li {
+      border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    .submenu li:last-child {
+      border-bottom: none;
+    }
+
+    .menu li:hover .submenu {
+      display: block;
+    }
+
+    /* Hero */
+    .hero {
+      height: 100vh;
+      background-image: url("leon.png");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      color: white;
+      font-size: 60px;
+      font-weight: bold;
+      flex-direction: column;
+    }
+
+    .hero h1 {
+      margin: 0;
+      line-height: 1.2;
+    }
+
+    /* Contenido */
+    .contenido {
+      padding: 50px;
+      text-align: center;
+    }
+
+    .contenido h2 {
+      font-weight: 300;
+      line-height: 1.6;
+    }
+
+    .contenido img {
+      margin-top: 20px;
+      width: 15%;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <!-- Logo -->
+    <div class="logo">
+      <img src="unnamed.png" alt="Logo INCO">
+      INCO
+    </div>
+
+    <!-- Menú -->
+    <ul class="menu">
+<h2><li><a href="index.html">Página principal</a></li></h2>
+<h2><li><a href="matricula.html">Proceso de matrícula</a></li></h2><li>
+<h2><a href="#">Oferta académica ▾</a></h2>
+<ul class="submenu">
+      <li><a href="conta.html">Técnico Administra...</a></li>
+<li><a href="conta.html">Técnico DSW</a></li>
+       <li><a href="st.html">Técnico Servicios..</a></li>
+              <li><a href="flex.html">Modalidades flexibles</a></li>
+
+</ul>
+</li>
+<li>
+  <h2>  <a href="#">Actividades extra curriculares ▾</a> </h2>
+<ul class="submenu">
+<li><a href="deporte.html">Deportes</a></li>
+<li><a href="arte y cultura.html">Arte y cultura</a></li>
+     </ul>
+</li>
+    </ul>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero">
+    <h1>DEPORTES.</h1>
+  </section>
+   <div class="contenido">
+  <h1>
+
+¡Vive la pasión del deporte en el Inco!</h1>
+<h2>En el INCO, el deporte es mucho más que un juego. Es una herramienta poderosa para tu desarrollo personal y académico.
+
+Al unirte a nuestros equipos, no solo te mantienes activo, sino que también:
+
+Fomentas la integración y el trabajo en equipo.
+
+Desarrollas la disciplina y el trabajo en equipo
+y mientras mejoras tu rendimiento académico.</h2>
+
+<h1>¡Únete a la acción y demuestra tu talento en nuestra Institucion!</h1>
+
+<h2>
+  <ul>
+  <li>Fútbol</li>
+
+<li>Baloncesto</li>
+
+<li>Volleyball</li></h2> </ul>
+
+<h1>¡Te esperamos para formar parte de nuestra comunidad deportiva!</h1>
+<hr>
+<img src="Fut1.png" alt="Ejemplo" style="width: 700px; height:auto; border-radius:8px;">
